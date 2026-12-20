@@ -13,7 +13,7 @@
   "devDependencies": {
     "ajv": "^8.17.1",
     "gray-matter": "^4.0.3",
-    "markdown-it": "^15.0.3",
+    "markdown-it": "^15.1.0",
     "markdownlint-cli2": "^0.24.2"
   },
   "overrides": {
