@@ -14,7 +14,7 @@ This code applies in project spaces and when representing the project publicly. 
 
 ## Reporting and enforcement
 
-Report conduct concerns privately to the maintainer through GitHub's private vulnerability reporting feature on the repository Security tab. Reports will be reviewed fairly and as promptly as possible, with respect for the reporter's privacy and security.
+To report content to repository administrators, use GitHub's **Report content** option and choose **Report to repository admins** when available. If that option is unavailable, or for other abuse, report privately to [GitHub Support](https://support.github.com/contact/report-abuse?category=report-abuse&report=other&report_type=unspecified). Reports to GitHub Support go to GitHub, not the maintainer; there is no separate private maintainer contact listed here. Do not use private vulnerability reporting for conduct concerns; it is reserved for security vulnerabilities.
 
 ## Enforcement guidelines
 
