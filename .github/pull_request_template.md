@@ -1,6 +1,6 @@
 # Summary
 
-<!-- Explain the change and link the issue discussed before this PR. -->
+<!-- Explain the change and link a relevant issue or discussion, if any. -->
 
 ## Validation
 
