@@ -234,6 +234,6 @@ export function renderReadme(resources) {
       lines.push('');
     }
   }
-  lines.push('See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a change and run validation.', '');
+  lines.push('See [CONTRIBUTING.md](CONTRIBUTING.md) for intake routes, resource conventions, and validation.', '');
   return lines.join('\n');
 }

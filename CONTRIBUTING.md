@@ -2,9 +2,9 @@
 
 This is a personal, curated collection. Questions, feedback, and ideas are welcome in [Discussions](https://github.com/rpothin/rpothin-agentic-tooling/discussions). The maintainer may turn an actionable proposal into an issue.
 
-Use the problem issue form to report a reproducible problem with an existing resource. Report security vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+Use the [problem issue form](https://github.com/rpothin/rpothin-agentic-tooling/issues/new?template=problem.yml) to report a reproducible problem with an existing resource. Report security vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 
-Community implementation pull requests are not invited. The maintainer retains implementation control, including changes made with AI assistance, and may credit community proposals. Pull requests remain available for the maintainer and automated maintenance.
+Community implementation pull requests are not invited. The maintainer implements accepted changes, with or without AI assistance, and may credit community proposals. Pull requests remain available for the maintainer and automated maintenance.
 
 The maintainer moderates the community and may use Copilot for assistance; the maintainer remains responsible for decisions.
 

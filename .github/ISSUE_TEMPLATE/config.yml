@@ -5,4 +5,4 @@ contact_links:
     about: Start a discussion with the maintainer and community.
   - name: Report a security vulnerability
     url: https://github.com/rpothin/rpothin-agentic-tooling/security/advisories/new
-    about: Report security vulnerabilities privately, not in a public issue.
+    about: Report security vulnerabilities privately, not in public issues, discussions, or comments.

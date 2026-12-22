@@ -20,4 +20,4 @@ No resources yet.
 
 No resources yet.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a change and run validation.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for intake routes, resource conventions, and validation.
