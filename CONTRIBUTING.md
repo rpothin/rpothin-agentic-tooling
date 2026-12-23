@@ -20,6 +20,6 @@ The validator checks explicit path-shaped MCP arguments and `${PLUGIN_ROOT}` or 
 
 ## Local checks
 
-Install Node.js 22 and Python, then run `npm ci` and `python -m pip install codespell==2.4.1`. Run `npm run build` after changing resource metadata, then run `npm run validate`. Validation checks metadata schemas, plugin and marketplace consistency, the generated index, Markdown, spelling, and focused validator tests.
+Install Node.js 22 and Python first, then run `npm ci` and `python -m pip install codespell==2.4.1`. Run `npm run build` after changing resource metadata, then run `npm run validate`. Validation checks metadata schemas, plugin and marketplace consistency, the generated index, Markdown, spelling, and focused validator tests.
 
 Participation is subject to the [Code of Conduct](CODE_OF_CONDUCT.md). Contributions are covered by the repository's [MIT license](LICENSE).
