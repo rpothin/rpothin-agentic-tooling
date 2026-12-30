@@ -3,5 +3,11 @@
   "owner": {
     "name": "rpothin"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "agent-skill-maintainer",
+      "source": "plugins/agent-skill-maintainer",
+      "description": "Authors Agent Skills, maintains Agent Plugin packages, and applies explicit quality, security, host, and release gates."
+    }
+  ]
 }

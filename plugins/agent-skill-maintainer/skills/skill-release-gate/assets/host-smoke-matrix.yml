@@ -1,0 +1,28 @@
+version: 1
+plugin: "<plugin-name>"
+candidate_version: "<version>"
+host:
+  command: "<host-cli>"
+  version: "<version>"
+cases:
+  - id: fresh-discovery
+    type: fresh-session
+    command: "<host-cli> plugin list --json"
+    expected: "one enabled candidate plugin with the intended source"
+  - id: positive-routing
+    type: routing
+    prompt: "<representative positive prompt per skill in scope>"
+    expected: "the intended skill is selected"
+  - id: negative-routing
+    type: routing
+    prompt: "<neighboring prompt per skill in scope>"
+    expected: "the skill is not selected for an out-of-scope request"
+  - id: reference-resolution
+    type: reference
+    expected: "conditional reference resolves within the intended package"
+  - id: lifecycle
+    type: disposable-install
+    expected: "upgrade and rollback work without an active duplicate"
+  - id: mcp-runtime
+    type: optional-mcp
+    expected: "declared tools work; unauthorized calls fail"

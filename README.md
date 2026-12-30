@@ -14,10 +14,16 @@ No resources yet.
 
 ## Skills
 
-No resources yet.
+| Name | Description | Client |
+| --- | --- | --- |
+| [agent-plugin-maintainer](plugins/agent-skill-maintainer/skills/agent-plugin-maintainer/SKILL.md) | Initializes, validates, and maintains skills-first Agent Plugin packages using Agent Plugins 1.0.0. Use when creating or checking plugin.json, immediate skills/ discovery, optional mcp.json, extension namespaces, package paths, local package lifecycle scripts, or repository integration metadata. Do NOT use for authoring SKILL.md content (use skill-builder), implementing a plugin client, host deployment, broad repository migrations, marketplace publication, or GitHub writes. | portable |
+| [skill-builder](plugins/agent-skill-maintainer/skills/skill-builder/SKILL.md) | Authors and structurally refactors Agent Skills (SKILL.md packages), including frontmatter, references, assets, scripts, routing, progressive disclosure, and authoring workflow. Use when creating, scaffolding, designing, or editing skill content or structure; use ONLY for those authoring tasks. Guides the agent through elicit-real-expertise → scope → frontmatter → scaffold → calibrate control → apply patterns → trim → validate → refine-with-real-execution. Do NOT use for: external performance evaluations, model trials, transcript analysis, regression gates, release readiness, Agent Plugin package validation, unrelated business logic, or Copilot Studio agent YAML. | portable |
+| [skill-release-gate](plugins/agent-skill-maintainer/skills/skill-release-gate/SKILL.md) | Reviews Agent Skill and Agent Plugin release readiness using structural validation, evidence traceability, host behavior, workflow security, and provenance. Use when assessing a candidate package, preparing a release checklist, or reporting readiness gaps. Do NOT use for authoring skill content, changing the candidate, publishing releases, or running protected model trials. | portable |
 
 ## Plugins
 
-No resources yet.
+| Name | Description | Client |
+| --- | --- | --- |
+| [agent-skill-maintainer](plugins/agent-skill-maintainer/plugin.json) | Authors Agent Skills, maintains Agent Plugin packages, and applies explicit quality, security, host, and release gates. | portable |
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for intake routes, resource conventions, and validation.
