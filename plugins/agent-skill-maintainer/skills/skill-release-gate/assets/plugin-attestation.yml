@@ -1,0 +1,74 @@
+# Starting point for a repository-owned Agent Plugin archive provenance job.
+# Run the repository's structural validators and required tests as independent
+# required checks before allowing a release tag.
+name: Agent Plugin archive provenance
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+  id-token: write
+  attestations: write
+
+env:
+  PLUGIN_ROOT: "plugins/<plugin-name>"
+  PACKAGE_NAME: "<plugin-name>"
+
+jobs:
+  archive-and-attest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+      - name: Checkout exact tagged candidate
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Confirm candidate package
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_TYPE" = "tag"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -f "$PLUGIN_ROOT/plugin.json"
+
+      - name: Create archive from tracked candidate files
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          source_root="$RUNNER_TEMP/plugin-source"
+          package_root="$source_root/$PACKAGE_NAME"
+          mkdir -p "$package_root"
+          strip_components="$(awk -F/ '{print NF}' <<<"$PLUGIN_ROOT")"
+          git archive --format=tar "$GITHUB_SHA" -- "$PLUGIN_ROOT" \
+            | tar --extract --file=- --directory="$package_root" \
+                --strip-components="$strip_components"
+          test -f "$package_root/plugin.json"
+          archive="dist/plugin-${GITHUB_SHA}.tar.gz"
+          commit_time="$(git show -s --format=%ct "$GITHUB_SHA")"
+          tar --sort=name --mtime="@$commit_time" --owner=0 --group=0 \
+            --numeric-owner --create --file=- --directory="$source_root" \
+            "$PACKAGE_NAME" | gzip -n >"$archive"
+          test -s "$archive"
+          sha256sum "$archive" >"${archive}.sha256"
+
+      - name: Attest plugin archive
+        uses: actions/attest-build-provenance@e8998f949152b193b063cb0ec769d69d929409be # v2.2.0
+        with:
+          subject-path: dist/plugin-${{ github.sha }}.tar.gz
+
+      - name: Upload plugin artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: plugin-${{ github.sha }}
+          path: dist/
+          retention-days: 90
+          if-no-files-found: error
