@@ -14,7 +14,10 @@ No resources yet.
 
 ## Skills
 
-No resources yet.
+| Name | Description | Client |
+| --- | --- | --- |
+| [local-plugin-cleanup](skills/local-plugin-cleanup/SKILL.md) | Removes a temporary user-level Copilot CLI plugin installation and, when unused, its worktree-backed marketplace registration. Use when ending a local plugin test or retiring its stale registration. Do NOT use for deleting Git worktrees, changing repository files, or removing shared or managed marketplaces. | copilot-only |
+| [local-plugin-test](skills/local-plugin-test/SKILL.md) | Makes an in-progress Agent Plugin in a Git worktree available for user-level Copilot CLI testing through a local marketplace. Use when testing a worktree plugin across sessions or refreshing its local marketplace catalog. Do NOT use for publishing a marketplace, installing a remote release, or removing a local test registration. | copilot-only |
 
 ## Plugins
 
