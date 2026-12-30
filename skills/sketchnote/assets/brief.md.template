@@ -1,0 +1,55 @@
+# Brief: [Topic]
+
+- **Density:** overview | poster
+- **Mode:** general | architecture
+- **Audience:** [Who]
+- **Purpose:** [What the reader should understand or do afterwards]
+- **Takeaway (one sentence):** "[Takeaway]"
+- **Assumptions made:** [None or list]
+
+## Key ideas
+
+| # | Heading | Labels (short phrases) | Source evidence |
+| --- | --- | --- | --- |
+| 1 | | | |
+
+## Relationships
+
+- Primary type: process | comparison | hub | layers | architecture | summary | transformation | profile
+- Connectors: `[Source] → [Target]` meaning [relationship]
+
+## Must-keep wording
+
+- Exact terms, numbers, qualifications: [List]
+
+## Visual concept
+
+- Layout and focal element: [Describe]
+- Creative direction: [Surface, texture, accents, highlighter]
+- Personality touches (0–3): [List]
+- Why these choices fit the topic: [Explain]
+
+## Architecture inventory (architecture mode only; omit otherwise)
+
+- View and scope: [Context, solution/components, deployment, or focused flow; question]
+- Status: [Existing, proposed, or mixed; distinguish visually if mixed]
+- Unknowns and exclusions: [Omit unsupported details; ask if required topology depends on them]
+
+| Component ID | Display name | Role / known technology | Source evidence |
+| --- | --- | --- | --- |
+| A | | | |
+
+| Boundary ID | Meaning | Member component IDs | Source evidence |
+| --- | --- | --- | --- |
+| [None unless supported] | | | |
+
+| Source ID | Target ID | Directed relationship | Known protocol / sequence | Source evidence |
+| --- | --- | --- | --- | --- |
+| A | B | | [Omit if unknown] | |
+
+| Product / family | Publisher page visited / access date | Terms / freshness | Symbol decision / fallback |
+| --- | --- | --- | --- |
+| | | | [Generic by default; no icons persisted in the skill] |
+
+- Semantic legend entries: [Only styles used]
+- Reference files and roles: [None or actual inspected files outside the skill]

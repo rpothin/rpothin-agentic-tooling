@@ -1,0 +1,44 @@
+# Prompt: [Topic] (v1)
+
+```text
+Create a <landscape|portrait> sketchnote explaining <TOPIC> for <AUDIENCE>.
+
+Purpose: <WHAT THE READER SHOULD UNDERSTAND>.
+Central takeaway: "<ONE SENTENCE>".
+
+Layout: <LAYOUT AND FOCAL ELEMENT>, reading order <ORDER>.
+Title at <POSITION>: "<TITLE>"; title icon: <DISTINCT ICON>.
+Content blocks, in reading order:
+1. <POSITION> — heading "<HEADING>", labels: "<LABEL>", "<LABEL>"; icon: <ICON>.
+2. …
+<Optional: Banner or tagline: "<TEXT>".>
+<Optional asides: sticky notes "<TEXT>", character doodle <DESCRIPTION>, signature "<TEXT>".>
+
+Connectors (no other arrows between content blocks):
+- arrow from "<A>" to "<B>" labelled "<RELATION>".
+
+<Architecture mode only; delete this section otherwise:
+View, scope and status: <VIEW; SCOPE; EXISTING/PROPOSED>.
+Map component IDs to the visible labels above: <ID = LABEL>.
+Boundary "<LABEL>" means <MEANING> and contains only <MEMBER LABELS>.
+Do not depict unsupported boundaries, hosting, protocols, or identity/security flows.
+Symbols: <GENERIC SYMBOL + EXACT PRODUCT NAME per node; inspected permitted references if any>.
+Legend: <ONLY SEMANTIC LINE/BORDER STYLES USED; omit if none>.
+Reference image roles: <NONE | EXPLICIT ROLE FOR EACH ACTUAL IMAGE INPUT>.
+>
+
+Creative direction: <STYLE STARTER FROM visual-style.md, ADAPTED: surface, texture,
+accents, highlighter, personality touches, mood>.
+
+Use only the quoted text for labels and spell each exactly as quoted, keeping its letter
+case. Preserve technical terms and qualifications. Do not add unsupported claims, logos,
+or watermarks.
+```
+
+- Size: omitted unless the user requested one
+- Input images: [None or path and role]
+
+## Edits
+
+| Version | Instruction |
+| --- | --- |

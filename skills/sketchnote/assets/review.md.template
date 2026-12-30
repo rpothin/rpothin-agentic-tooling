@@ -1,0 +1,39 @@
+# Review: [Topic]
+
+Creative direction: [Surface, texture, accents, touches]
+
+| Check | v1 | v2 | v3 | Notes |
+| --- | --- | --- | --- | --- |
+| Factual fidelity | | | | |
+| Text accuracy | | | | |
+| Coverage | | | | |
+| Relationships | | | | |
+| Reading order | | | | |
+| Legibility | | | | |
+| Consistency | | | | |
+| Appeal | | | | |
+| Format | | | | |
+
+Legend: ✅ pass · ⚠️ minor · ❌ blocker
+
+## Architecture checks (architecture mode only; omit otherwise)
+
+| Check | v1 | v2 | v3 | Inventory comparison / notes |
+| --- | --- | --- | --- | --- |
+| Topology | | | | |
+| Boundaries | | | | |
+| Names and symbols | | | | |
+| Legend | | | | |
+| Uncertainty | | | | |
+| Scope and density | | | | |
+
+- Symbol choices and publisher provenance: [Generic substitutions; pages visited; references used]
+- Artwork fidelity: [No official artwork or unverified generated reproduction; known defects]
+- Unverified edges / containment: [None or list; never mark unverified topology PASS]
+
+## Decision
+
+- Final version: `<slug>-v<n>.png`
+- Remaining known defects: [None or list]
+- Proposed escalation (if any): simplify | split
+- Lesson for this run: [Optional]
