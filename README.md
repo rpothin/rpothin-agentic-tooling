@@ -14,7 +14,9 @@ No resources yet.
 
 ## Skills
 
-No resources yet.
+| Name | Description | Client |
+| --- | --- | --- |
+| [sketchnote](skills/sketchnote/SKILL.md) | Plans, renders, and inspects hand-drawn sketchnote images using Copilot's image generation tool. Use when the user asks for a sketchnote, visual summary, visual notes, whiteboard-style infographic, illustrated concept or profile, architecture sketchnote, or hand-drawn solution architecture image. Supports architecture explanations with grounded components, boundaries, and flows and first-party icon-family discovery. Do NOT use for editable Mermaid, SVG, or draw.io diagrams, formal engineering specifications, slide decks, UI mockups, photo editing, logo creation, or unrelated images. | copilot-only |
 
 ## Plugins
 
