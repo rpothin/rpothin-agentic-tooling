@@ -14,7 +14,9 @@ No resources yet.
 
 ## Skills
 
-No resources yet.
+| Name | Description | Client |
+| --- | --- | --- |
+| [agents-md-builder](skills/agents-md-builder/SKILL.md) | Authors, improves, or audits repository instructions for coding agents. Use when asked to create, scaffold, shorten, or audit AGENTS.md, CLAUDE.md, or .github/copilot-instructions.md, or to give a coding agent repository-specific onboarding guidance. Do NOT use for general documentation, CI workflows, Copilot Studio agent YAML, or Agent Skill authoring. | portable |
 
 ## Plugins
 
