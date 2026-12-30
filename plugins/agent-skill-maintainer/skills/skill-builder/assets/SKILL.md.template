@@ -1,0 +1,37 @@
+---
+name: <REPLACE-WITH-DIR-NAME>
+description: "<Third-person description. What it does. Use when <positive triggers, keywords the user would say>. Do NOT use for <negative triggers>.>"
+---
+
+# <Human-friendly title>
+
+<One-sentence purpose statement. What this skill enables the agent to do.>
+
+## When to activate
+
+<Explicit trigger conditions. Mirror the description's positive triggers. Add anti-triggers if there is a similar skill that could conflict.>
+
+## Non-negotiable rules
+
+<Bullet list of rules the agent must not violate. Keep to what would be wrong by default without them.>
+
+## Workflow
+
+<Numbered steps in chronological order. Each step is a third-person imperative. Add "If X, do Y" branches only when the branch is common.>
+
+1. …
+2. …
+3. …
+
+## Gotchas
+
+<Concrete corrections the agent will get wrong without being told. Not general advice. Delete this section only if you truly have none — but you probably have some.>
+
+- …
+- …
+
+## References
+
+<Only include if you have JiT files. Each pointer has a condition.>
+
+- See `references/<file>.md` when <specific trigger>.
